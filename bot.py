@@ -11,7 +11,7 @@ apihelper.proxy = {
     "https": "socks5h://127.0.0.1:10808"
 }
 
-BOT_TOKEN = ("9086336958:AAGefavkT4-VRuti0TebR7v6D6RSwHZ62Ys")
+BOT_TOKEN = ("******")
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
