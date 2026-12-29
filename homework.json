@@ -1,0 +1,94 @@
+{
+  "-5188238511": [
+    {
+      "subject": "предмtyutututyет",
+      "homework": "31tyutyutyyt",
+      "deadline": "3026-12-31T18:00",
+      "user": "dartvaperr",
+      "user_id": 9183228747
+    },
+    {
+      "subject": "экономика",
+      "homework": "ничего",
+      "any_people": [
+        "dart1k_meow"
+      ],
+      "deadline": "2027-01-01T15:20:00",
+      "user": "dartvaperr",
+      "user_id": 9183228747,
+      "username": "dart1k_YT"
+    }
+  ],
+  "-1004414255496": [
+    {
+      "subject": "англ. яз",
+      "homework": "зачет!",
+      "deadline": "2026-12-28T10:50:00",
+      "user": "Dart Vader",
+      "user_id": 1849835228,
+      "username": "dart1k_meow",
+      "reminded_48h": true,
+      "reminded_24h": true,
+      "reminded_12h": true
+    },
+    {
+      "subject": "даня",
+      "homework": "отметелить всей группой даню",
+      "any_people": [
+        "GGourdyLover",
+        "KrosBobrovski",
+        "breadlycat",
+        "dodokingloool"
+      ],
+      "deadline": "2026-12-29T10:00:00",
+      "user": "Dart Vader",
+      "user_id": 1849835228,
+      "username": "dart1k_meow",
+      "reminded_48h": true,
+      "reminded_24h": true,
+      "reminded_12h": true
+    }
+  ],
+  "-5522517409": [
+    {
+      "subject": "экономика",
+      "homework": "домашку",
+      "any_people": [
+        "dart1k_YT"
+      ],
+      "deadline": "2027-10-15T15:00:00",
+      "user": "Dart Vader",
+      "user_id": 1849835228,
+      "username": "dart1k_meow"
+    },
+    {
+      "subject": "экономика",
+      "homework": "домашку?",
+      "any_people": [],
+      "deadline": "2026-12-29T00:19:00",
+      "user": "Dart Vader",
+      "user_id": 1849835228,
+      "username": "dart1k_meow",
+      "reminded_48h": true,
+      "reminded_24h": true,
+      "reminded_12h": true,
+      "reminded_6h": true
+    },
+    {
+      "subject": "мяу",
+      "homework": "мяу",
+      "any_people": [
+        "dart1k_YT",
+        "dart1k_YT"
+      ],
+      "deadline": "2026-12-29T00:20:00",
+      "user": "Dart Vader",
+      "user_id": 1849835228,
+      "username": "dart1k_meow",
+      "reminded_48h": true,
+      "reminded_24h": true,
+      "reminded_12h": true,
+      "reminded_6h": true
+    }
+  ]
+}
